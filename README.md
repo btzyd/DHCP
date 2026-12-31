@@ -1,5 +1,7 @@
 ## DHCP: Detecting Hallucinations by Cross-modal Attention Pattern in Large Vision-Language Mode
 
+> **Notice:** We found some issues in the previously released dataset (`POPE-COCO.jsonl`) and have now updated it to the corrected version. Further updates are currently in progress.
+
 This is a PyTorch implementation of the [DHCP paper](https://arxiv.org/abs/2411.18659), which is accepted by ACMMM 2025.
 
 ## Preparing the environment, code, data and model
